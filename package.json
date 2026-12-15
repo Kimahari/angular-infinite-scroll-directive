@@ -27,7 +27,7 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^22.3.1",
+    "@angular-devkit/build-angular": "^21.2.25",
     "@angular/cli": "^22.2.3",
     "@angular/compiler-cli": "^21.2.25",
     "@angular/language-service": "^21.2.25",
@@ -55,6 +55,8 @@
   "overrides": {
     "request@2.88.2": {
       "form-data": "2.5.6"
-    }
+    },
+    "css-what": "8.1.0",
+    "websocket-driver": "0.8.3"
   }
 }
